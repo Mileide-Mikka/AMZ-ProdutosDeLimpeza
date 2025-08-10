@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>AMV - Loja</title>
+  </head>
+  <body>
+    <header>
+      <h1>AMV - Produtos de Limpeza</h1>
+    </header>
+
+    <main>
+      <!-- ...código existente... -->
+      <section id="produtos">
+        <h2>Produtos</h2>
+        <div class="produto">
+          <img
+            src="./imagensProdutos/Agua-Sanitaria-1L-Suprema-106157.png"
+            alt="Água Sanitária"
+            width="120"
+          />
+          <h3>Água Sanitária</h3>
+          <p>Cloro Ativo 2 Litros - Suprema</p>
+          <span>R$ 10,00</span>
+          <button onclick="adicionarAoCarrinho('Cloro', 10)">
+            Adicionar ao carrinho
+          </button>
+        </div>
+        <div class="produto">
+          <img
+            src="./imagensProdutos/desinfetante_casa_e_perfume_1l.webp"
+            alt="Casa e Perfume Desinfetante 1 litro bottle with blue cap and colorful label displaying the brand name Casa and Perfume in white script on a blue background, product placed against a plain white background, clean and inviting appearance"
+            width="120"
+          />
+          <h3>Desinfetante</h3>
+          <p>Casa e Perfume 1L</p>
+          <span>R$ 15,00</span>
+          <button onclick="adicionarAoCarrinho('Desinfetante', 15)">
+            Adicionar ao carrinho
+          </button>
+        </div>
+      </section>
+      <!-- ...código existente... -->
+      <!-- ...código existente... -->
+      <section id="carrinho">
+        <h2>Carrinho</h2>
+        <ul id="lista-carrinho"></ul>
+        <p>Total: R$ <span id="total-carrinho">0.00</span></p>
+        <button onclick="finalizarCompra()">Finalizar Compra</button>
+      </section>
+      <!-- ...código existente... -->
+    </main>
+    <footer>
+      <p>&copy; 2024 AMV. Todos os direitos reservados.</p>
+    </footer>
+    <!-- ...código existente... -->
+    <script src="script.js"></script>
+  </body>
+</html>
